@@ -6,7 +6,7 @@ A Python-based security tool that connects to an Okta tenant, automatically disc
 
 ## The Problem 
 
-In eneterprise environments, non-humnan identites (NHIs) - service accounts, API intergrations, and bots - accumulate over time with no standardized lifecycle management. Security teams often lack visibility into:
+In enterprise environments, non-humnan identites (NHIs) - service accounts, API intergrations, and bots - accumulate over time with no standardized lifecycle management. Security teams often lack visibility into:
 
 -Which service accounts exist and who owns them 
 -Whether credentials have ever been rotated 
